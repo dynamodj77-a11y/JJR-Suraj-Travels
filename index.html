@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JJR Suraj Travels | Shimla Manali Spiti Taxi Service</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial,sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #0d1b2a;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+            nav a:hover {
+                color: #ffb703;
+            }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            margin: 5px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #ffb703;
+            color: black;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #0d1b2a;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+            color: #0d1b2a;
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+            .about img {
+                width: 100%;
+                border-radius: 15px;
+            }
+
+        .about-text p {
+            line-height: 1.8;
+        }
+
+        .features {
+            margin-top: 20px;
+        }
+
+            .features li {
+                margin: 10px 0;
+            }
+
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+            .card:hover {
+                transform: translateY(-8px);
+            }
+
+            .card img {
+                width: 100%;
+                height: 220px;
+                object-fit: cover;
+            }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 15px;
+        }
+
+            .gallery img {
+                width: 100%;
+                height: 250px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+        .contact {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.1);
+        }
+
+            .contact p {
+                margin: 15px 0;
+                font-size: 18px;
+            }
+
+        .whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        footer {
+            background: #0d1b2a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width:768px) {
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h1 {
+                font-size: 40px;
+            }
+
+            .hero-content p {
+                font-size: 18px;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">JJR Suraj Travels</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Explore Himachal With Us</h1>
+
+            <p>
+                24×7 Taxi Service • Shimla • Manali • Spiti • Kasol • Dharamshala
+            </p>
+
+            <a href="#contact" class="btn btn-primary">Book Now</a>
+
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary">Call Now</a>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2 class="section-title">About Us</h2>
+
+        <div class="about">
+
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200">
+
+            <div class="about-text">
+
+                <h3>JJR Suraj Travels</h3>
+
+                <p>
+                    JJR Suraj Travels provides reliable taxi services and customized
+                    tour packages across Himachal Pradesh. Whether you're planning a
+                    family vacation, honeymoon trip, adventure tour, or local sightseeing,
+                    we ensure a comfortable and memorable experience.
+                </p>
+
+                <ul class="features">
+                    <li>✔ 24x7 Taxi Available</li>
+                    <li>✔ Local & Outstation Tours</li>
+                    <li>✔ Professional Drivers</li>
+                    <li>✔ Family & Honeymoon Packages</li>
+                    <li>✔ Affordable Prices</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="destinations">
+
+        <h2 class="section-title">Popular Destinations</h2>
+
+        <div class="destinations">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200">
+                <div class="card-content">
+                    <h3>Shimla</h3>
+                    <p>The Queen of Hills.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200">
+                <div class="card-content">
+                    <h3>Manali</h3>
+                    <p>Snow mountains and adventure.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1200">
+                <div class="card-content">
+                    <h3>Spiti Valley</h3>
+                    <p>The land of monasteries.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200">
+                <div class="card-content">
+                    <h3>Kasol</h3>
+                    <p>Beautiful valley escape.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="services">
+
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-box">
+                <h3>Taxi Service</h3>
+                <p>24×7 taxi booking across Himachal Pradesh.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Tour Packages</h3>
+                <p>Customized travel plans for every budget.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Airport Pickup</h3>
+                <p>Convenient pickup and drop service.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Hotel Booking</h3>
+                <p>Affordable hotel and stay arrangements.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="section-title">Travel Gallery</h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200">
+
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200">
+
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200">
+         
+ 
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact">
+
+            <p><strong>JJR Suraj Travels</strong></p>
+
+            <p>📍 Kullu, Himachal Pradesh</p>
+            <a href="tel:9805755752" class="call-btn">
+                📞 Call Now: 9805755752
+            </a>
+            <a href="tel: 9816803830" class="call-btn">
+            / 9816803830
+            </a>
+
+            <p>
+               
+                📷 Instagram:
+
+                <a href="https://instagram.com/travel_with_jjr" target="_blank">
+                    @travel_with_jjr
+                </a>
+            </p>
+
+            <p>🚖 Taxi Available 24×7</p>
+
+            <a class="whatsapp"
+               href="https://wa.me/9805755752"
+               target="_blank">
+                Book on WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 JJR Suraj Travels | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
